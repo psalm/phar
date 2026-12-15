@@ -3,7 +3,8 @@
 	"description": "Composer-based Psalm Phar",
 	"license": ["MIT"],
 	"require": {
-		"php": "^8.2"
+		"php": "^8.2",
+		"psalm/psalm-plugin-api": "0.5.6"
 	},
 	"conflict": {
 		"vimeo/psalm" : "*"
