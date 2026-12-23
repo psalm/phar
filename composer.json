@@ -4,7 +4,7 @@
 	"license": ["MIT"],
 	"require": {
 		"php": "^8.2",
-		"psalm/psalm-plugin-api": "0.5.9"
+		"psalm/psalm-plugin-api": "0.5.10"
 	},
 	"conflict": {
 		"vimeo/psalm" : "*"
